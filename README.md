@@ -4,13 +4,27 @@
 
 **Student at SRMIST Kattankulathur.**
 
+<a href="https://github.com/AhmadSaud12/bioshield-ai"><img src="https://img.shields.io/badge/%F0%9F%9B%A1%EF%B8%8F%20SIH-BioShield%20AI-CDFB52?labelColor=0b0f16&style=for-the-badge" alt="BioShield AI"></a>
 <a href="https://mumbai-local-timetable-tracker-zldqey.freebuff.site"><img src="https://img.shields.io/badge/%F0%9F%9A%86%20Live-Mumbai%20Local%20Tracker-CDFB52?labelColor=0b0f16&style=for-the-badge" alt="Mumbai Local Tracker"></a>
 <a href="https://expert-healthcare-booking-s8lykq.freebuff.site"><img src="https://img.shields.io/badge/%F0%9F%8F%A5%20Live-Clinic%20Booking-CDFB52?labelColor=0b0f16&style=for-the-badge" alt="Clinic Booking"></a>
-<a href="https://github.com/AhmadSaud12/bioshield-ai"><img src="https://img.shields.io/badge/%F0%9F%9B%A1%EF%B8%8F%20SIH-BioShield%20AI-CDFB52?labelColor=0b0f16&style=for-the-badge" alt="BioShield AI"></a>
 
 </div>
 
 ---
+
+## 🛡️ [BioShield AI](https://github.com/AhmadSaud12/bioshield-ai)
+
+An early-warning platform for livestock and poultry disease outbreaks.
+
+🏆 **Smart India Hackathon.** Cleared the college level; waiting on the next results.
+
+- 🐄 Outbreak risk scoring with an XGBoost model
+- 📞 Contact tracing service for field follow-up
+- 📱 Flutter mobile app for vets on the ground
+- 🖥️ Two React dashboards: vet desk and government view
+- ⚙️ FastAPI backend, an ML worker, and a full Docker Compose setup
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/XGBoost-EB5E28?style=flat-square&logoColor=white" alt="XGBoost"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 
 ## 🚆 [Mumbai Local Tracker](https://mumbai-local-timetable-tracker-zldqey.freebuff.site)
 
@@ -39,20 +53,6 @@ An appointment booking system for a clinic, running on Cloudflare Workers with D
 - ✅ Unit tests with Vitest and end-to-end checks with Playwright
 
 <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"> <img src="https://img.shields.io/badge/D1%20SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="D1 SQL"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0b0f16" alt="JavaScript"> <img src="https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Cloud API"> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest">
-
-## 🛡️ [BioShield AI](https://github.com/AhmadSaud12/bioshield-ai)
-
-An early-warning platform for livestock and poultry disease outbreaks.
-
-🏆 **Smart India Hackathon.** Cleared the college level; waiting on the next results.
-
-- 🐄 Outbreak risk scoring with an XGBoost model
-- 📞 Contact tracing service for field follow-up
-- 📱 Flutter mobile app for vets on the ground
-- 🖥️ Two React dashboards: vet desk and government view
-- ⚙️ FastAPI backend, an ML worker, and a full Docker Compose setup
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/XGBoost-EB5E28?style=flat-square&logoColor=white" alt="XGBoost"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 
 ---
 
