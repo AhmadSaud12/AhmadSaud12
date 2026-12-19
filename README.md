@@ -11,9 +11,11 @@
 
 ---
 
-## 🚆 Mumbai Local Tracker
+## 🚆 [Mumbai Local Tracker](https://mumbai-local-timetable-tracker-zldqey.freebuff.site)
 
 A timetable and next-train board for Mumbai suburban trains.
+
+🔗 **Live:** [mumbai-local-timetable-tracker-zldqey.freebuff.site](https://mumbai-local-timetable-tracker-zldqey.freebuff.site)
 
 - 🛤️ Western, Central and Harbour lines
 - 📍 60+ stations in English, Hindi and Marathi
@@ -23,9 +25,11 @@ A timetable and next-train board for Mumbai suburban trains.
 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0b0f16" alt="JavaScript"> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA"> <img src="https://img.shields.io/badge/Offline%20ready-0b0f16?style=flat-square&logo=cloudflare&logoColor=CDFB52" alt="Offline ready">
 
-## 🏥 Clinic Booking Site
+## 🏥 [Clinic Booking Site](https://expert-healthcare-booking-s8lykq.freebuff.site)
 
 An appointment booking system for a clinic, running on Cloudflare Workers with D1.
+
+🔗 **Live:** [expert-healthcare-booking-s8lykq.freebuff.site](https://expert-healthcare-booking-s8lykq.freebuff.site)
 
 - 📅 Public booking page and a staff desk with sign-in
 - 🎟️ 80 slots a day, slot caps, cancellation flow and staff alerts
